@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__node_repl__js$|[Bb]rowser",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 /absolute/path/to/hooks/hooks/codex/browser-qa/browser-pretool-context.py",
+            "timeout": 10,
+            "statusMessage": "Adding browser QA guidance"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^mcp__node_repl__js$|[Bb]rowser",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 /absolute/path/to/hooks/hooks/codex/browser-qa/browser-pretool-context.py",
+            "timeout": 10,
+            "statusMessage": "Reviewing browser QA observations"
+          }
+        ]
+      }
+    ]
+  }
+}
